@@ -1,0 +1,1 @@
+Welcome to BOTW's Wiki homepage! Anyways a smal description of Best Of The Worst, is that it's a (for now) 32 track pack that mainly uses Riivolution. It's made up of tracks that are not bad technically but are mostly disliked. Expect somewhat sketchy/wonky or hard CTs here.
