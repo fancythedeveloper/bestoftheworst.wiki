@@ -1,1 +1,1 @@
-Welcome to Best Of The Worst's GitHub Wiki! Anyways a small description of Best Of The Worst, is that it's a (for now) 32 track pack that mainly uses Riivolution. It's made up of tracks that are not bad technically but are mostly disliked. Expect somewhat sketchy/wonky or hard CTs here.
+Welcome to Best of the Worst's GitHub Wiki! Best of the Worst is (for now) planned to be a 32 track pack that uses Riivolution. It's made up of tracks that are not necessarily objectively flawed, but are at least mostly disliked. Expect somewhat sketchy/wonky or hard custom tracks here.
